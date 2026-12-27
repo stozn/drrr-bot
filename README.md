@@ -1,5 +1,7 @@
 # Drrr-Bot
 
+# Drrr Nonebot2 适配器已发布：https://github.com/stozn/nonebot2_drrr
+
 一个用于 [drrr.com](https://drrr.com) 的 Python 版 Bot，基于 **Socket.IO（WebSocket）** 实时通信。
 
 本项目是基于 [Transfusion/durararobot](https://github.com/Transfusion/durararobot) 进行修改的。
